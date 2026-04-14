@@ -22,7 +22,7 @@ Trabajamos desde el **diseño en planos** hasta la **ejecución en terreno**, ac
 </td>
 <td width="35%" align="right">
 
-<img src="primera.jpg" width="100%" alt="Soldadura industrial Weldian"/>
+<img src="IMG/primera.jpg" width="100%" alt="Soldadura industrial Weldian"/>
 
 </td>
 </tr>
@@ -47,7 +47,7 @@ Un enfoque **técnico, seguro y orientado a la durabilidad**.
 </td>
 <td width="35%" align="right">
 
-<img src="segunda.jpg" width="100%" alt="Montaje de estructuras metálicas"/>
+<img src="IMG/segunda.jpg" width="100%" alt="Montaje de estructuras metálicas"/>
 
 </td>
 </tr>
@@ -75,7 +75,7 @@ Ejecución de soldaduras en estructuras que soportan cargas críticas, aplicando
 </td>
 <td width="35%" align="right">
 
-<img src="terceratermianciones.jpg" width="100%" alt="Soldadura estructural industrial"/>
+<img src="IMG/terceratermianciones.jpg" width="100%" alt="Soldadura estructural industrial"/>
 
 </td>
 </tr>
@@ -101,7 +101,7 @@ Armado e instalación de estructuras metálicas en obra, siguiendo planos de ing
 </td>
 <td width="35%" align="right">
 
-<img src="cuarta.jpg" width="100%" alt="Montaje estructuras metálicas en terreno"/>
+<img src="IMG/cuarta.jpg" width="100%" alt="Montaje estructuras metálicas en terreno"/>
 
 </td>
 </tr>
@@ -127,7 +127,7 @@ Elaboración e interpretación de planos técnicos para fabricación y montaje, 
 </td>
 <td width="35%" align="right">
 
-<img src="quinta.jpg" width="100%" alt="Planos técnicos ingeniería metálica"/>
+<img src="IMG/quinta.jpg" width="100%" alt="Planos técnicos ingeniería metálica"/>
 
 </td>
 </tr>
@@ -153,7 +153,7 @@ Fabricación de piezas y conjuntos metálicos con terminaciones de calidad, cump
 </td>
 <td width="35%" align="right">
 
-<img src="sexta.jpg" width="100%" alt="Fabricación metálica y terminaciones"/>
+<img src="IMG/sexta.jpg" width="100%" alt="Fabricación metálica y terminaciones"/>
 
 </td>
 </tr>
@@ -182,7 +182,7 @@ Planificamos, ejecutamos y entregamos estructuras que **duran, resisten y funcio
 </td>
 <td width="35%" align="right">
 
-<img src="primera.jpg" width="100%" alt="Equipo Weldian"/>
+<img src="IMG/primera.jpg" width="100%" alt="Equipo Weldian"/>
 
 </td>
 </tr>
