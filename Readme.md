@@ -213,7 +213,7 @@ Inspección final, verificación dimensional y entrega documentada.
 </td>
 <td width="35%" align="right">
 
-<img src="segunda.jpg" width="100%" alt="Metodología de trabajo Weldian"/>
+<img src="IMG/decimo.jpg" width="100%" alt="Metodología de trabajo Weldian"/>
 
 </td>
 </tr>
